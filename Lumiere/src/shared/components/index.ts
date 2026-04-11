@@ -1,0 +1,5 @@
+export { Button } from '@/shared/components/Button'
+export { Card } from '@/shared/components/Card'
+export { Input } from '@/shared/components/Input'
+export { Modal } from '@/shared/components/Modal'
+export { Table } from '@/shared/components/Table'
